@@ -1,0 +1,7 @@
+pandas
+streamlit
+openai
+python-dotenv
+matplotlib
+langchain
+langchain-openai
