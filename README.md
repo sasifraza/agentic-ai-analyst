@@ -79,7 +79,7 @@ agentic_ai_analyst
 
 ----------------------------------------
 
-HOW TO RUN
+**HOW TO RUN**
 
 Clone the repo
 
